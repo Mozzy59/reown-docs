@@ -14,9 +14,9 @@ MDC
 - Smart accounts
 - Notifications
 - Multiple chains: **EVM**, **Solana**, and **Bitcoin**
-
+For detailed documentation, visit [Reown AppKit Docs](https://docs.reown.com/appkit).
 Supported libraries:
-- `wagmi`, `ethers@v6` (EVM)
+- `wagmi`, `Ethers.js` (EVM)
 - `@solana/web3.js` (Solana)
 
 ---
@@ -24,9 +24,11 @@ Supported libraries:
 ## RULES
 - **IMPORTANT**: If the project already exists, **DO NOT** try to re-initialize it (e.g., using `create-next-app`). Verify the existing project structure first.
 - Use `pnpm` for installing dependencies if no specific package manager is indicated.
+> 💡 Tip: If you are using Yarn, replace `pnpm` with `yarn add`.
+
 - Ensure environment variables (like `NEXT_PUBLIC_PROJECT_ID`) are correctly set up. You might need to create `.env.local` manually due to security restrictions.
 - If you see ATTENTION somewhere, make sure you follow the directions in the comment
-- Do not ask user for approval to continue, just continue runnin the instructions
+- Do not ask user for approval to continue, just continue running the instructions
 
 ## :dart: Goal
 
